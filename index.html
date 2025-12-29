@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pooja | Creative Engineer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top, #0f2027, #000);
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    header {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      text-align: center;
+      position: relative;
+    }
+
+    header h1 {
+      font-size: 3.5rem;
+      letter-spacing: 2px;
+    }
+
+    header span {
+      color: #00f5d4;
+    }
+
+    header p {
+      margin-top: 15px;
+      font-size: 1.2rem;
+      opacity: 0.8;
+    }
+
+    .scroll-down {
+      position: absolute;
+      bottom: 30px;
+      animation: bounce 2s infinite;
+      font-size: 1rem;
+      opacity: 0.7;
+    }
+
+    @keyframes bounce {
+      0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+      40% { transform: translateY(-10px); }
+      60% { transform: translateY(-5px); }
+    }
+
+    section {
+      padding: 80px 10%;
+    }
+
+    .section-title {
+      font-size: 2.5rem;
+      margin-bottom: 40px;
+      text-align: center;
+      color: #00f5d4;
+    }
+
+    /* About */
+    .about {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 40px;
+      align-items: center;
+    }
+
+    .about-card {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 30px;
+      border-radius: 16px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 0 20px rgba(0, 245, 212, 0.1);
+    }
+
+    /* Skills */
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+    }
+
+    .skill-card {
+      background: linear-gradient(145deg, #061c24, #020b10);
+      padding: 25px;
+      border-radius: 20px;
+      text-align: center;
+      transition: 0.4s;
+      border: 1px solid rgba(0,245,212,0.2);
+    }
+
+    .skill-card:hover {
+      transform: translateY(-10px) scale(1.05);
+      box-shadow: 0 0 25px rgba(0, 245, 212, 0.4);
+    }
+
+    /* Projects */
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+    }
+
+    .project-card {
+      background: rgba(255, 255, 255, 0.06);
+      padding: 25px;
+      border-radius: 18px;
+      transition: 0.4s;
+      border-left: 4px solid #00f5d4;
+    }
+
+    .project-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 0 20px rgba(0,245,212,0.3);
+    }
+
+    /* Terminal Contact */
+    .terminal {
+      background: #000;
+      padding: 30px;
+      border-radius: 15px;
+      font-family: monospace;
+      box-shadow: 0 0 20px rgba(0,245,212,0.4);
+      max-width: 600px;
+      margin: auto;
+    }
+
+    .terminal span {
+      color: #00f5d4;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      opacity: 0.6;
+    }
+
+    /* Particles */
+    canvas {
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: -1;
+    }
+
+  </style>
+</head>
+<body>
+
+<canvas id="particles"></canvas>
+
+<header>
+  <h1>Hi, I'm <span>Pooja</span></h1>
+  <p>Engineer | Innovator | AI & Sustainable Tech Enthusiast</p>
+  <div class="scroll-down">⬇ Scroll Down</div>
+</header>
+
+<section>
+  <h2 class="section-title">About Me</h2>
+  <div class="about">
+    <div class="about-card">
+      <p>
+        I'm an engineering student passionate about building meaningful technology.
+        I work on AI, IoT, sustainability-based projects and love turning ideas into working products.
+      </p>
+    </div>
+    <div class="about-card">
+      <p>
+        My goal is to create innovative systems that solve real-world problems
+        using smart data, automation and ethical engineering.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Skills</h2>
+  <div class="skills">
+    <div class="skill-card">Python & AI</div>
+    <div class="skill-card">Flask & APIs</div>
+    <div class="skill-card">Web Development</div>
+    <div class="skill-card">IoT & Sensors</div>
+    <div class="skill-card">Data Analysis</div>
+    <div class="skill-card">Sustainability Tech</div>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Projects</h2>
+  <div class="projects">
+    <div class="project-card">
+      <h3>Kinetic Energy Tracker</h3>
+      <p>Human motion → Energy credits using mobile sensors, Flask & web dashboard.</p>
+    </div>
+    <div class="project-card">
+      <h3>AI Accident Prediction</h3>
+      <p>Predicts accident-prone areas using ML for safer hill roads.</p>
+    </div>
+    <div class="project-card">
+      <h3>Stroke Early Detection App</h3>
+      <p>Wearable-based AI system to detect abnormal health patterns.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Contact</h2>
+  <div class="terminal">
+    <p><span>></span> contact --email</p>
+    <p>pooja@email.com</p>
+    <br>
+    <p><span>></span> contact --github</p>
+    <p>github.com/pooja</p>
+    <br>
+    <p><span>></span> contact --linkedin</p>
+    <p>linkedin.com/in/pooja</p>
+  </div>
+</section>
+
+<footer>
+  © 2025 Pooja | Built with ❤️ & Code
+</footer>
+
+<script>
+  const canvas = document.getElementById('particles');
+  const ctx = canvas.getContext('2d');
+
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+
+  let particles = [];
+
+  for (let i = 0; i < 80; i++) {
+    particles.push({
+      x: Math.random() * canvas.width,
+      y: Math.random() * canvas.height,
+      r: Math.random() * 2 + 1,
+      dx: Math.random() * 0.5,
+      dy: Math.random() * 0.5
+    });
+  }
+
+  function animate() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    ctx.fillStyle = '#00f5d4';
+
+    particles.forEach(p => {
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+      ctx.fill();
+
+      p.x += p.dx;
+      p.y += p.dy;
+
+      if (p.x > canvas.width || p.x < 0) p.dx *= -1;
+      if (p.y > canvas.height || p.y < 0) p.dy *= -1;
+    });
+
+    requestAnimationFrame(animate);
+  }
+
+  animate();
+</script>
+
+</body>
+</html>
